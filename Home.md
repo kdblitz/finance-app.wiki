@@ -4,6 +4,3 @@ Ideas for improvement
 - summarize unpaid/owing counter on dashboard
 - button to mark 'changed' payments
 - update title to expense form name
-
-Bug
-- UI: use flex to address large data views
